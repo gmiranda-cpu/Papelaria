@@ -1,6 +1,6 @@
 # Papelaria Central
 
-Aluno: SEU NOME - RA: SEU RA
+Aluno: Gustavo Miranda Rodrigues - RA: 25000286
 
 Aplicação para controlar os produtos de uma papelaria: cadastro, listagem, busca, edição, detalhes e exclusão. Os dados ficam numa API fake feita com JSON Server.
 
