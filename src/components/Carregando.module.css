@@ -1,0 +1,22 @@
+.carregando {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  color: #666;
+}
+
+.bolinha {
+  width: 30px;
+  height: 30px;
+  border: 4px solid #cfe5e2;
+  border-top-color: #1d6b62;
+  border-radius: 50%;
+  animation: rodar 0.9s linear infinite;
+}
+
+@keyframes rodar {
+  to {
+    transform: rotate(360deg);
+  }
+}

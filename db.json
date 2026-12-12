@@ -1,0 +1,54 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Caderno Universitário 10 Matérias",
+      "descricao": "Caderno espiral com 200 folhas pautadas e capa dura.",
+      "categoria": "Cadernos",
+      "preco": 32.9,
+      "quantidade": 18,
+      "sku": "CAD-1001",
+      "dataCadastro": "2026-12-01"
+    },
+    {
+      "id": "2",
+      "nome": "Caneta Esferográfica Azul",
+      "descricao": "Caneta esferográfica ponta média 1.0mm, cor azul.",
+      "categoria": "Escrita",
+      "preco": 2.5,
+      "quantidade": 120,
+      "sku": "CAN-1002",
+      "dataCadastro": "2026-12-02"
+    },
+    {
+      "id": "3",
+      "nome": "Lápis de Cor 24 Cores",
+      "descricao": "Caixa com 24 lápis de cor sextavados.",
+      "categoria": "Arte e Pintura",
+      "preco": 19.9,
+      "quantidade": 4,
+      "sku": "LAP-1003",
+      "dataCadastro": "2026-12-03"
+    },
+    {
+      "id": "4",
+      "nome": "Papel Sulfite A4",
+      "descricao": "Resma de papel sulfite A4 com 500 folhas, 75g.",
+      "categoria": "Papéis",
+      "preco": 29.9,
+      "quantidade": 9,
+      "sku": "PAP-1004",
+      "dataCadastro": "2026-12-04"
+    },
+    {
+      "id": "5",
+      "nome": "Grampeador de Mesa",
+      "descricao": "Grampeador metálico para grampos 26/6, até 20 folhas.",
+      "categoria": "Escritório",
+      "preco": 24.9,
+      "quantidade": 2,
+      "sku": "GRA-1005",
+      "dataCadastro": "2026-12-05"
+    }
+  ]
+}

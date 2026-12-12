@@ -1,0 +1,54 @@
+.navbar {
+  background: #0f3d3e;
+  color: #fff;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+}
+
+.marca {
+  font-size: 1.3rem;
+  font-weight: 700;
+  padding: 0 8px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.link {
+  color: #c9e4e0;
+  text-decoration: none;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+.link:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.ativo {
+  background: #1d6b62;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    min-height: auto;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 16px;
+    z-index: 10;
+  }
+
+  .menu {
+    flex-direction: row;
+  }
+}

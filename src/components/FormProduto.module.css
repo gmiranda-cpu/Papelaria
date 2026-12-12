@@ -1,0 +1,82 @@
+.form {
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.linha {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  font-weight: 400;
+}
+
+.campo small {
+  color: #c62828;
+  font-weight: 400;
+}
+
+.acoes {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.acoes button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.acoes button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.voltar {
+  background: #e0e0e0;
+}
+
+.salvar {
+  background: #1d6b62;
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .form {
+    padding: 16px;
+  }
+
+  .linha {
+    grid-template-columns: 1fr;
+  }
+
+  .acoes button {
+    flex: 1;
+  }
+}

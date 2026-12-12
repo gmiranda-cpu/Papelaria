@@ -1,0 +1,88 @@
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+}
+
+.categoria {
+  background: #e3f1ef;
+  color: #1d6b62;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.sku {
+  color: #888;
+  font-family: monospace;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.preco {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.qtd,
+.qtdBaixa {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+.qtdBaixa {
+  color: #c4620b;
+}
+
+.botoes {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.botoes a,
+.botoes button {
+  flex: 1;
+  text-align: center;
+  padding: 7px 0;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  text-decoration: none;
+  border: 1px solid #1d6b62;
+  color: #1d6b62;
+  background: #fff;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.botoes a:hover {
+  background: #e3f1ef;
+}
+
+.botoes button {
+  border-color: #c62828;
+  color: #c62828;
+}
+
+.botoes button:hover {
+  background: #fdecec;
+}
